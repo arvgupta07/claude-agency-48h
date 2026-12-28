@@ -1,0 +1,11 @@
+{
+  "round": 1,
+  "job": "05-chai-ad",
+  "model_requested": "claude-opus-5-6",
+  "started": "2026-12-27T04:10:30.517Z",
+  "session_id": "11089b26-2ae6-421d-b833-70984b0361f2",
+  "ended": "2026-12-27T08:31:02.000Z",
+  "interrupted": true,
+  "note": "Written 28 Dec from round-1.jsonl: the round-1 process was stopped (session ended) before it finished, so the runner never wrote this file. Last log event 08:31:02Z.",
+  "kind": "brief"
+}

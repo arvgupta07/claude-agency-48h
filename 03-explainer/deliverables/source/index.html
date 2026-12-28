@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Bachat Labs explainer: preview</title>
+<style>body{margin:0;background:#1b1f1e;color:#eee;font:16px system-ui;display:grid;place-items:center;min-height:100vh}
+main{width:min(94vw,1280px)}canvas{width:100%;display:block;border-radius:8px}div{display:flex;gap:14px;align-items:center;margin-top:14px}
+input{flex:1}button{font:inherit;padding:8px 20px;cursor:pointer}</style>
+<main><canvas id="cv" width="1920" height="1080"></canvas>
+<div><button id="play">Play</button><input id="bar" type="range" min="0" max="30" step="0.0333" value="0" aria-label="Time"><span id="now">0.0 s</span></div></main>
+<audio id="au" src="music.wav" preload="auto"></audio>
+<script src="config.js"></script><script src="animation.js"></script>
+<script>
+const $=i=>document.getElementById(i),x=$('cv').getContext('2d'),a=$('au');
+const show=t=>{drawFrame(x,t);$('bar').value=t;$('now').textContent=t.toFixed(1)+' s';};
+const loop=()=>{show(Math.min(a.currentTime,29.99));if(!a.paused)requestAnimationFrame(loop);};
+$('play').onclick=()=>a.paused?a.play():a.pause();
+a.onplay=()=>{$('play').textContent='Pause';loop();};a.onpause=()=>$('play').textContent='Play';
+$('bar').oninput=e=>{a.currentTime=+e.target.value;show(+e.target.value);};
+show(0);
+</script></html>

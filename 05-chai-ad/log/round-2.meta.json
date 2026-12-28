@@ -1,0 +1,71 @@
+{
+  "round": 2,
+  "job": "05-chai-ad",
+  "model_requested": "claude-opus-5-6",
+  "started": "2026-12-28T01:01:57.060Z",
+  "resumed_from": "11089b26-2ae6-421d-b833-70984b0361f2",
+  "kind": "continue",
+  "session_id": "11089b26-2ae6-421d-b833-70984b0361f2",
+  "result": "The Kesar Leaf ad is finished: 15 seconds, 1080x1920, 30 fps, MP4 with sound. Every shot is now at full resolution, and this version replaces yesterday's backup.\n\n**What you'll see**\n1. Chai pours from high above into a clay kulhad, and steam rises.\n2. A close-up shows the stream landing and the foam building.\n3. Loose tea leaves and cardamom, with the kulhad behind.\n4. The full, steaming cup as two last drops fall.\n5. The end card: \"Kesar Leaf. Masala chai, the slow way.\" in your saffron and brown.\n\nThe picture is a 3D scene written in code, with no footage, stock clips or AI video. The pour sound and music are generated from code too, so there's no third-party audio to license.\n\n**Fixed today:** my last check found a one-frame glowing speck on the cup and dark slivers in the foam. I fixed the causes, re-rendered the affected frames and rebuilt the video. Repeat scans of the frames came back clean.\n\n**Before you post**\n- **Listen to it once.** I could only check the sound by measurement, not by ear. The loudness is normal for Reels and YouTube.\n- **Check the end card font.** It's set in Garamond. If you have a logo or brand font, send it and only the end card needs to change.\n\nThe four posters are the pour, the foam close-up, the finished cup and the end card. They're the same size as the video, so they suit phone screens and social posts; large prints would need a higher-resolution render.\n\nEverything is in `C:\\Users\\me\\Desktop\\Claude Code\\ARV-STUDIO\\claude-ai\\longs\\18-opus-56-remake-topic-to-pick\\tests\\05-chai-ad\\deliverables`:\n- KesarLeaf_15s_1080x1920.mp4\n- DELIVERY.md\n- posters",
+  "is_error": false,
+  "num_turns": 33,
+  "duration_ms": 1903077,
+  "modelUsage": {
+    "claude-opus-5-6": {
+      "inputTokens": 32,
+      "outputTokens": 12158,
+      "cacheReadInputTokens": 1336836,
+      "cacheCreationInputTokens": 138794,
+      "webSearchRequests": 0,
+      "costUSD": 1.6210072,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 2838,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 138794,
+      "canonicalModel": "claude-opus-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "usage": {
+    "input_tokens": 32,
+    "cache_creation_input_tokens": 138794,
+    "cache_read_input_tokens": 1336836,
+    "output_tokens": 12158,
+    "output_tokens_details": {
+      "thinking_tokens": 2838
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 138794,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 618,
+        "cache_read_input_tokens": 137229,
+        "cache_creation_input_tokens": 1565,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1565
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "ended": "2026-12-28T01:33:46.548Z",
+  "wall_minutes": 31.8,
+  "exit_code": 0,
+  "models_used": [
+    "claude-opus-5-6"
+  ]
+}

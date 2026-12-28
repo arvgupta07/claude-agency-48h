@@ -1,0 +1,50 @@
+{
+ "target": 65817,
+ "target_label": "₹66,000",
+ "jobs": {
+  "01-website": {
+   "rate": 9751,
+   "status": "approved",
+   "rounds": 1,
+   "earned": 9751,
+   "approved_at": "2026-12-27T04:21:50Z",
+   "build_minutes": 11.3
+  },
+  "02-dashboard": {
+   "rate": 1951,
+   "status": "approved",
+   "rounds": 1,
+   "earned": 1951,
+   "approved_at": "2026-12-27T04:14:39Z",
+   "build_minutes": 4.2
+  },
+  "03-explainer": {
+   "rate": 19501,
+   "status": "approved",
+   "rounds": 1,
+   "earned": 19501,
+   "approved_at": "2026-12-27T04:23:31Z",
+   "build_minutes": 9.4
+  },
+  "04-pitch-deck": {
+   "rate": 17063,
+   "status": "approved",
+   "rounds": 1,
+   "earned": 17063,
+   "approved_at": "2026-12-27T04:25:50Z",
+   "build_minutes": 11.8
+  },
+  "05-chai-ad": {
+   "rate": 17551,
+   "status": "approved",
+   "rounds": 1,
+   "earned": 17551,
+   "delivered_at": "2026-12-28T01:33:46Z",
+   "build_minutes": 292.3,
+   "note": "Round 1 (27 Dec 04:10-08:31Z) was interrupted 5 frames from done; continued 28 Dec 01:02-01:33Z in the same session (not a revision). Delivered 21.4 h after the brief, inside the 48 h deadline.",
+   "approved_at": "2026-12-28T03:01:15Z",
+   "review": "Arv (client) approved, 28 Dec 2026; outcome only, no per-check comments given."
+  }
+ },
+ "board": 65817
+}

@@ -1,0 +1,87 @@
+{
+  "round": 1,
+  "job": "03-explainer",
+  "model_requested": "claude-opus-5-6",
+  "started": "2026-12-27T04:14:04.276Z",
+  "resumed_from": null,
+  "session_id": "294eb89b-4a16-4cac-bae8-7bfb79c159d4",
+  "result": "The 30-second Bachat Labs explainer is finished: 1920x1080, 30 fps, exactly 30 seconds, with original music. I checked still frames from every scene and measured the audio levels, but I can't listen to audio, so play it once with sound before it goes out.\n\n**The film**\n- **Problem (0–7 s):** five small payments take a ₹500 balance down to ₹196, then \"Where did ₹304 go?\"\n- **How it works (7–17 s):** you pay ₹72 for lunch, eight ₹1 coins count it up to ₹80, and ₹8 goes into savings.\n- **Result (17–25 s):** the ₹8 coin drops into a jar, which fills over 100 days until \"Goal reached!\"\n- **End card (25–30 s):** \"Bachat Labs: save without thinking\" and \"Join the waitlist\".\n\n**Changing it later:** all the text, colours and amounts are in one settings file, and totals update themselves. I tested this on a copy with different colours, amounts and wording, and it worked.\n\n**What the client should know** (also in the delivery note)\n- **Example figures:** apart from ₹72 → ₹80, I made up the numbers, such as ₹26 saved a day and a ₹2,600 weekend trip. The savings scene is labelled \"Example figures\", but the client should confirm them.\n- **Waitlist button:** it's only a picture, so the real link has to go in the Instagram bio and beside the video on the website.\n- **Logo and web address:** neither was supplied. The name is in plain type, and there is a setting to add the address.\n- **Instagram size:** widescreen will look small on phones. A vertical version would be a separate job.\n\nEverything is in `deliverables`; the `work` folder beside it holds only my test images and can be deleted.\n- `bachat-labs-explainer.mp4`\n- `HOW-TO-EDIT.md`\n- `DELIVERY.md`\n- `source/`",
+  "is_error": false,
+  "num_turns": 34,
+  "duration_ms": 561071,
+  "modelUsage": {
+    "claude-haiku-5-5": {
+      "inputTokens": 1861,
+      "outputTokens": 25,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0.00019860000000000003,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-opus-5-6": {
+      "inputTokens": 28,
+      "outputTokens": 36159,
+      "cacheReadInputTokens": 828903,
+      "cacheCreationInputTokens": 100471,
+      "webSearchRequests": 0,
+      "costUSD": 1.6928406,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 9995,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 100471,
+      "canonicalModel": "claude-opus-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "usage": {
+    "input_tokens": 28,
+    "cache_creation_input_tokens": 100471,
+    "cache_read_input_tokens": 828903,
+    "output_tokens": 36159,
+    "output_tokens_details": {
+      "thinking_tokens": 9995
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 100471,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 4,
+        "output_tokens": 639,
+        "cache_read_input_tokens": 118271,
+        "cache_creation_input_tokens": 3412,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3412
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "ended": "2026-12-27T04:23:30.873Z",
+  "wall_minutes": 9.4,
+  "exit_code": 0,
+  "models_used": [
+    "claude-haiku-5-5",
+    "claude-opus-5-6"
+  ]
+}

@@ -1,0 +1,221 @@
+<!doctype html>
+<!-- When the café opens, change data-opened="no" to "yes". The top line then shows "Open now" or "Closed now" by itself. -->
+<html lang="en-IN" data-opened="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tapri Twelve Café | Chai, coffee and snacks in Indiranagar, Bangalore</title>
+<meta name="description" content="Chai, coffee and snacks at twelve tables on 100 Feet Road, Indiranagar. 7am to 11pm. See the menu and order on WhatsApp.">
+<meta name="theme-color" content="#F6B62C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tapri Twelve Café, Indiranagar">
+<meta property="og:description" content="Chai, coffee and snacks at twelve tables. 7am to 11pm.">
+<!-- Put your domain in front of share.png once you have one, e.g. https://yourdomain.in/share.png -->
+<meta property="og:image" content="share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fonts/tapri-sign.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>/* evening colours, 6.30pm to 6am India time */
+(function(){var d=new Date(Date.now()+198e5),h=d.getUTCHours()+d.getUTCMinutes()/60;if(h>=18.5||h<6){document.documentElement.className='night';document.querySelector('meta[name=theme-color]').content='#14323A'}})()</script>
+<script src="script.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CafeOrCoffeeShop",
+ "name": "Tapri Twelve Café",
+ "telephone": "+919000000000",
+ "servesCuisine": "Chai, coffee and snacks",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "12, 100 Feet Road, Indiranagar",
+  "addressLocality": "Bengaluru",
+  "addressRegion": "Karnataka",
+  "postalCode": "560038",
+  "addressCountry": "IN"
+ },
+ "openingHoursSpecification": {
+  "@type": "OpeningHoursSpecification",
+  "dayOfWeek": [
+   "Monday",
+   "Tuesday",
+   "Wednesday",
+   "Thursday",
+   "Friday",
+   "Saturday",
+   "Sunday"
+  ],
+  "opens": "07:00",
+  "closes": "23:00"
+ }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<!-- illustrations -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-masala" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><g transform="translate(-6 0)"><path d="M23 14h34l-5 55H28z" fill="#FFF9EA"/><path d="M24.2 24h31.6l-4 44.5H28.2z" fill="#C67A3C" stroke="none"/><path d="M24.2 24h31.6l-.6 6H24.8z" fill="#E3A765" stroke="none"/><path d="M34 33l1.5 30M46 33l-1.5 30" stroke="#8E4E20" stroke-width="2.2"/><path d="M23 14h34l-5 55H28z" fill="none"/></g><g fill="#7FA04A"><path d="M57 65c0-7 5-12 9-12s7 5 5 10-8 8-14 2z"/><path d="M58 65l10-9" stroke-width="1.8"/></g><g transform="translate(66 36)" fill="#8A4B22" stroke-width="2"><path d="M0-10l2.800 6.500L10-3.500 5 2 6.500 9 0 5-6.500 9-5 2-10-3.500l7.200 0z"/><circle r="1.800" fill="#F6B62C" stroke-width="1.200"/></g></g></symbol>
+  <symbol id="i-ginger" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><g transform="translate(-6 0)"><path d="M23 14h34l-5 55H28z" fill="#FFF9EA"/><path d="M24.2 24h31.6l-4 44.5H28.2z" fill="#C67A3C" stroke="none"/><path d="M24.2 24h31.6l-.6 6H24.8z" fill="#E3A765" stroke="none"/><path d="M34 33l1.5 30M46 33l-1.5 30" stroke="#8E4E20" stroke-width="2.2"/><path d="M23 14h34l-5 55H28z" fill="none"/></g><path d="M51 66c-3-5 1-9 5-9 0-5 1-10 6-10s6 5 4 9c5-3 10-1 10 4s-5 6-9 6c-3 5-13 5-16 0z" fill="#E2B878"/><path d="M58 60l5 1M65 53l3 1M69 62l3-2" stroke-width="1.8"/></g></symbol>
+  <symbol id="i-filter" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><path d="M12 48h56l-6 19q-1 3-4 3H22q-3 0-4-3z" fill="#C9D3D1"/><path d="M8 48h64" stroke-width="5"/><path d="M8.500 48h63" stroke="#EEF3F1" stroke-width="1.800"/><path d="M27 15h26l-3 31H30z" fill="#E6ECEA"/><path d="M23 15h34" stroke-width="6"/><path d="M24 15h32" stroke="#B87742" stroke-width="2.600"/><path d="M35 24l1 16M24 57l2 7" stroke="#fff" stroke-width="3"/></g></symbol>
+  <symbol id="i-cold" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><path d="M46 30L55 5l8 2" fill="none" stroke-width="6.500"/><path d="M46 30L55 5l8 2" fill="none" stroke="#A3301F" stroke-width="2.600"/><path d="M22 18h36l-5 53H27z" fill="#FFF9EA"/><path d="M23 27h34l-4 43.500H27z" fill="#A8693C" stroke="none"/><path d="M23 27h34l-1 11q-6 5-11 0t-11 1-10-1z" fill="#F3DDB8" stroke="none"/><rect x="31" y="43" width="11" height="11" rx="2" transform="rotate(-14 36 48)" fill="#D9A873" stroke-width="1.800"/><rect x="41" y="54" width="9" height="9" rx="2" transform="rotate(16 45 58)" fill="#D9A873" stroke-width="1.800"/><path d="M22 18h36l-5 53H27z" fill="none"/></g></symbol>
+  <symbol id="i-bun" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><ellipse cx="40" cy="66" rx="35" ry="6" fill="#fff"/><g><path d="M6 53h33v6q0 5-5 5H11q-5 0-5-5z" fill="#EBC07C"/><path d="M4 46h37v7H4z" fill="#FFE27A"/><path d="M5 46q-1-20 17-21 13 0 17 6v15z" fill="#C6732B"/><path d="M12 38q2-6 8-7" fill="none" stroke="#F0B36B" stroke-width="3"/></g><g transform="translate(80 0) scale(-1 1)"><path d="M6 53h33v6q0 5-5 5H11q-5 0-5-5z" fill="#EBC07C"/><path d="M4 46h37v7H4z" fill="#FFE27A"/><path d="M5 46q-1-20 17-21 13 0 17 6v15z" fill="#C6732B"/></g></g></symbol>
+  <symbol id="i-samosa" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><path d="M45 26q3-4 6 0l22 34q2 5-3 6H34z" fill="#CF8433"/><path d="M24 22q3-5 6 0l23 41q2 5-4 6H10q-6-1-4-6z" fill="#E7A348"/><path d="M27 30q-2 18-12 30M27 30q6 16 17 29" fill="none" stroke="#A8611F" stroke-width="2"/><g fill="#A8611F" stroke="none"><circle cx="26" cy="50" r="1.600"/><circle cx="31" cy="58" r="1.600"/><circle cx="23" cy="61" r="1.600"/></g></g></symbol>
+  <symbol id="i-sandwich" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><path d="M7 57L53 12q4-3 5 2l14 43z" fill="#F7E3B6"/><path d="M20 49l8-8M33 50l14-14M47 51l9-9" stroke="#C98C46" stroke-width="3"/><path d="M8 57h64v5H8z" fill="#fff"/><path d="M6 61q5 6 10 1t11 1 11-1 11 1 11-1 13-1v5H6z" fill="#7FA04A"/><path d="M9 66h62v4H9z" fill="#D9432B"/><path d="M8 70h64v6H8z" fill="#E9C382"/></g></symbol>
+  <symbol id="i-roll" viewBox="0 0 80 80"><g class="i" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(28 40 40)"><path d="M26 20h28v50q0 5-5 5H31q-5 0-5-5z" fill="#EBC07C"/><path d="M25 20q-1-10 6-10 3-6 9-4 7-4 10 3 6 1 5 11z" fill="#8DB04B"/><rect x="29" y="10" width="10" height="10" rx="2" fill="#FFF6E0" transform="rotate(-12 34 15)"/><rect x="42" y="9" width="10" height="10" rx="2" fill="#F08A3C" transform="rotate(10 47 14)"/><path d="M31 27l2 8M46 25l-1 9" stroke="#A8611F" stroke-width="2.400"/><path d="M24 40l32-7v38q0 5-5 5H29q-5 0-5-5z" fill="#fff"/><path d="M24 50l32-7M24 60l32-7M24 70l32-7" stroke="#A3301F" stroke-width="2.400"/></g></g></symbol>
+  <g id="t-chai"><circle r="11" fill="#fff"/><circle r="7.500" fill="#C67A3C"/></g>
+  <g id="t-coffee"><circle r="15" fill="#C9D3D1"/><circle r="9" fill="#EEF3F1"/><circle r="6" fill="#7A4524"/></g>
+  <g id="t-bun"><circle r="16" fill="#fff"/><circle r="10.500" fill="#C6732B"/><path d="M-5-3q2-4 6-4" fill="none" stroke="#F0B36B"/></g>
+  <g id="t-samosa"><circle r="16" fill="#fff"/><path d="M-9 5L-2-10 4 6z" fill="#E7A348"/><path d="M-1 8L7-7l5 13z" fill="#CF8433"/></g>
+  <g id="t-paper"><path d="M-15-11h30v22h-30z" fill="#fff"/><path d="M-11-6h22M-11 0h9M-11 5h9" stroke-width="1.800"/><path d="M2-1h9v7H2z" fill="#A9D6C3" stroke-width="1.400"/></g>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2.500a9.500 9.500 0 0 0-8.200 14.300L2.500 21.500l4.900-1.300A9.500 9.500 0 1 0 12 2.500z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.300 7.300c.6-.5 1.200-.3 1.500.3l.7 1.500c.2.500 0 .9-.6 1.500.8 1.600 1.900 2.600 3.500 3.400.6-.7 1-.9 1.500-.7l1.500.8c.6.3.7.9.2 1.500-.8 1-2 1.200-3.400.7-2.700-1-4.600-2.900-5.500-5.500-.5-1.400-.3-2.700.6-3.500z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <p class="status"><i></i><span id="status">Opening soon</span></p>
+      <nav aria-label="Main"><a href="#menu">Menu</a><a href="#find-us">Find us</a></nav>
+    </div>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="kn" lang="kn">ಬನ್ನಿ, ಚಹಾ ಕುಡಿಯೋಣ!</p>
+        <h1><span>Tapri </span><span>Twelve </span><span class="cafe">Café</span></h1>
+        <p class="lede">Chai, coffee and snacks at twelve tables on 100 Feet Road, Indiranagar. 7am to 11pm.</p>
+        <div class="cta">
+          <a class="btn btn-main" data-wa href="https://wa.me/919000000000?text=Hi%20Tapri%20Twelve%21%20I%E2%80%99d%20like%20to%20place%20an%20order."><svg aria-hidden="true"><use href="#wa"/></svg>Order on WhatsApp</a>
+          <a class="btn btn-line" href="#menu">See the menu</a>
+        </div>
+      </div>
+<svg class="scene" viewBox="30 30 604 358" role="img" aria-label="A chai stall with a striped awning and a steaming kettle, and an auto-rickshaw parked beside it" stroke="#1D1A16" stroke-width="3.600">
+<g class="glow" stroke="none" fill="#F6B62C"><circle cx="220" cy="170" r="215" opacity=".1"/><circle cx="220" cy="170" r="165" opacity=".14"/></g>
+<path d="M-3000 362h7000v60H-3000z" fill="#A3301F" stroke="none"/><path d="M-3000 362h7000"/>
+<path d="M62 100h316v140H62z" fill="#0F4A40"/><path class="glow" d="M64 102h312v136H64z" fill="#D9862A" stroke="none"/>
+<path d="M62 90v272M378 90v272" stroke-width="9"/>
+<path d="M84 168h88" stroke-width="7"/><path d="M92 149h16v15H92zM115 143h15v21h-15z" fill="#C9D3D1"/><path d="M138 153h27l-4 11h-19z" fill="#F6B62C"/>
+<path d="M190 104v34" stroke-width="2.600"/><path class="glow" d="M182 146a22 22 0 1 0 16 0z" fill="#FFF3B0" stroke="none"/><path d="M183 137h14l3 9a10.500 10.500 0 1 1-20 0z" fill="#FFE27A"/>
+<path d="M40 62h36v40a18 18 0 0 1-36 0z" fill="#A3301F"/><path d="M76 62h36v40a18 18 0 0 1-36 0z" fill="#fff"/><path d="M112 62h36v40a18 18 0 0 1-36 0z" fill="#A3301F"/><path d="M148 62h36v40a18 18 0 0 1-36 0z" fill="#fff"/><path d="M184 62h36v40a18 18 0 0 1-36 0z" fill="#A3301F"/><path d="M220 62h36v40a18 18 0 0 1-36 0z" fill="#fff"/><path d="M256 62h36v40a18 18 0 0 1-36 0z" fill="#A3301F"/><path d="M292 62h36v40a18 18 0 0 1-36 0z" fill="#fff"/><path d="M328 62h36v40a18 18 0 0 1-36 0z" fill="#A3301F"/><path d="M364 62h36v40a18 18 0 0 1-36 0z" fill="#fff"/>
+<path d="M58 40h324l18 24H40z" fill="#A3301F"/><path d="M94 40L76 64M130 40l-18 24M166 40l-12 24M202 40l-6 24M238 40l6 24M274 40l12 24M310 40l18 24M346 40l18 24" stroke-width="2.400"/>
+<path d="M46 230h348v14H46z" fill="#8E4E20"/><path d="M62 244h316v118H62z" fill="#A9D6C3"/><path d="M62 334h316v28H62z" fill="#0F4A40"/>
+<rect x="148" y="256" width="144" height="66" rx="9" fill="#F6B62C"/><text x="220" y="311" font-size="64" text-anchor="middle" style="font-family:var(--sign)" fill="#A3301F" stroke="none">12</text>
+<g fill="#FFF3DA"><circle cx="105" cy="289" r="17"/><circle cx="335" cy="289" r="17"/></g><g fill="#A3301F"><circle cx="105" cy="289" r="7"/><circle cx="335" cy="289" r="7"/></g>
+<g transform="translate(74 199)"><path d="M0 0h18l-3 31H3z" fill="#FFF9EA"/><path d="M1 7h16l-2.400 23H3.400z" fill="#C67A3C" stroke="none"/><path d="M0 0h18l-3 31H3z" fill="none"/></g><g transform="translate(99 199)"><path d="M0 0h18l-3 31H3z" fill="#FFF9EA"/><path d="M1 7h16l-2.400 23H3.400z" fill="#C67A3C" stroke="none"/><path d="M0 0h18l-3 31H3z" fill="none"/></g><g transform="translate(124 199)"><path d="M0 0h18l-3 31H3z" fill="#FFF9EA"/><path d="M1 7h16l-2.400 23H3.400z" fill="#C67A3C" stroke="none"/><path d="M0 0h18l-3 31H3z" fill="none"/></g><g transform="translate(149 199)"><path d="M0 0h18l-3 31H3z" fill="#FFF9EA"/><path d="M1 7h16l-2.400 23H3.400z" fill="#C67A3C" stroke="none"/><path d="M0 0h18l-3 31H3z" fill="none"/></g>
+<path d="M192 221h88v9h-88z" fill="#1D1A16"/><path d="M206 220q3-10 8 0 5-12 10 0 5-13 11 0 5-12 10 0 5-10 8 0z" fill="#F6B62C" stroke-width="2"/>
+<path d="M210 160q26-38 52 0" fill="none" stroke-width="6"/>
+<path d="M262 188q14-3 17-23l12-3q0 34-27 44z" fill="#C9D3D1"/>
+<path d="M210 164h52q12 20 8 38-2 9-10 9h-48q-8 0-10-9-4-18 8-38z" fill="#DDE5E3"/><path d="M213 178q-4 10-1 21" fill="none" stroke="#fff" stroke-width="5"/><path d="M212 164q24-16 48 0z" fill="#C9D3D1"/><circle cx="236" cy="153" r="4" fill="#1D1A16"/>
+<g class="steam" fill="none" stroke="#FFF9EA" stroke-width="5"><path d="M292 154q-8-8 0-16t0-16"/><path d="M304 158q-8-8 0-16t0-16"/><path d="M280 152q-8-8 0-16t0-16"/></g>
+<g transform="translate(301 184)"><rect x="0" y="8" width="30" height="38" rx="6" fill="#EAF4EE"/><circle cx="9" cy="39" r="5" fill="#D98E3F" stroke-width="1.800"/><circle cx="20" cy="39" r="5" fill="#D98E3F" stroke-width="1.800"/><circle cx="22" cy="31" r="5" fill="#D98E3F" stroke-width="1.800"/><circle cx="11" cy="30" r="5" fill="#D98E3F" stroke-width="1.800"/><circle cx="16" cy="24" r="5" fill="#D98E3F" stroke-width="1.800"/><rect x="1" y="0" width="28" height="9" rx="3" fill="#A3301F"/><rect x="0" y="8" width="30" height="38" rx="6" fill="none"/></g><g transform="translate(338 184)"><rect x="0" y="8" width="30" height="38" rx="6" fill="#EAF4EE"/><rect x="4" y="19" width="6" height="25" rx="2" fill="#E7B566" stroke-width="1.800"/><rect x="12" y="19" width="6" height="25" rx="2" fill="#E7B566" stroke-width="1.800"/><rect x="20" y="19" width="6" height="25" rx="2" fill="#E7B566" stroke-width="1.800"/><rect x="1" y="0" width="28" height="9" rx="3" fill="#F6B62C"/><rect x="0" y="8" width="30" height="38" rx="6" fill="none"/></g>
+<path class="glow" d="M440 284L300 262v98h60l80-62z" fill="#FFE27A" stroke="none" fill-opacity=".28"/>
+<path d="M470 206h140v110H470z" fill="#3A342C"/><path d="M500 262h88v44h-88z" fill="#6B4A33"/><path d="M500 262q0-22 14-22h62q14 0 14 22z" fill="#7F5A3E"/>
+<path d="M452 268l22-62h28l-10 62z" fill="#EAF4EE"/><path d="M500 206v96" stroke-width="5"/>
+<path d="M462 212q2-32 40-32h90q38 0 40 48l-4 8q-6-14-22-14H476q-12 0-14-10z" fill="#F6B62C"/>
+<path d="M606 222q22 0 24 22l4 86H604z" fill="#F6B62C"/>
+<path d="M438 326q-6-44 14-60h42v40h14l4-20h122q6 24 2 44H438z" fill="#1F7A4D"/><path d="M516 302h116" stroke="#F6B62C" stroke-width="5"/>
+<circle cx="448" cy="290" r="9" fill="#FFE27A"/>
+<g fill="#1D1A16"><circle cx="466" cy="342" r="19"/><circle cx="594" cy="342" r="19"/></g><g fill="#C9D3D1"><circle cx="466" cy="342" r="8"/><circle cx="594" cy="342" r="8"/></g>
+<path d="M434 336q2-26 32-26t32 26q-12-10-32-10t-32 10z" fill="#F6B62C"/>
+</svg>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="floor">
+    <div class="wrap floor-in">
+      <div>
+        <h2>Twelve tables. That’s the whole place.</h2>
+        <p>A tapri is a roadside chai stall. Ours has twelve tables and a seat for you. Small place, short menu, long hours.</p>
+      </div>
+      <div class="tables" role="img" aria-label="Twelve café tables seen from above, eleven with chai, coffee and snacks on them and one marked Yours">
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(0 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-chai" x="47" y="52"/><use href="#t-chai" x="72" y="71"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(45 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-coffee" x="46" y="69"/><use href="#t-paper" x="69" y="46"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(90 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-samosa" x="50" y="51"/><use href="#t-chai" x="75" y="72"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(20 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/><circle cx="60" cy="16" r="13" fill="#F6B62C"/><circle cx="60" cy="104" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-chai" x="46" y="72"/><use href="#t-chai" x="57" y="45"/><use href="#t-chai" x="76" y="66"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(70 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-bun" x="60" y="47"/><use href="#t-coffee" x="64" y="78"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(0 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-paper" x="52" y="50"/><use href="#t-chai" x="73" y="75"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(45 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-chai" x="46" y="48"/><use href="#t-samosa" x="69" y="69"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(90 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-coffee" x="47" y="51"/><use href="#t-coffee" x="73" y="70"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(30 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/><circle cx="60" cy="16" r="13" fill="#F6B62C"/><circle cx="60" cy="104" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-chai" x="60" y="43"/><use href="#t-chai" x="46" y="70"/><use href="#t-chai" x="74" y="70"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(0 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-bun" x="50" y="51"/><use href="#t-chai" x="74" y="73"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(60 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><use href="#t-coffee" x="72" y="49"/><use href="#t-samosa" x="51" y="70"/></svg>
+        <svg viewBox="0 0 120 120" stroke="#1D1A16" stroke-width="2.6"><g transform="rotate(45 60 60)"><circle cx="16" cy="60" r="13" fill="#F6B62C"/><circle cx="104" cy="60" r="13" fill="#F6B62C"/></g><circle cx="60" cy="60" r="39" fill="#FFF3DA"/><text x="60" y="68" font-size="23" fill="#A3301F" stroke="none">Yours</text></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU: change a name or price here and the WhatsApp order follows -->
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <h2>The menu</h2>
+      <p class="note">Tap Add and we’ll write your WhatsApp order for you.</p>
+      <div class="cols">
+        <div>
+          <h3>Chai</h3>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-masala"/></svg><div><span class="name">Masala Chai</span><span class="price">₹40</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-ginger"/></svg><div><span class="name">Ginger Chai</span><span class="price">₹45</span></div></li>
+          </ul>
+          <h3>Coffee</h3>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-filter"/></svg><div><span class="name">Filter Coffee</span><span class="price">₹60</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-cold"/></svg><div><span class="name">Cold Coffee</span><span class="price">₹120</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Snacks</h3>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-bun"/></svg><div><span class="name">Bun Maska</span><span class="price">₹50</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-samosa"/></svg><div><span class="name">Samosa (2 pc)</span><span class="price">₹30</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-sandwich"/></svg><div><span class="name">Veg Sandwich</span><span class="price">₹90</span></div></li>
+            <li><svg aria-hidden="true"><use href="#i-roll"/></svg><div><span class="name">Paneer Roll</span><span class="price">₹110</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap order-in">
+      <div>
+        <h2>Order on WhatsApp</h2>
+        <p>This is the message we’ll fill in for you. You can change it in WhatsApp before you send it.</p>
+      </div>
+      <div>
+        <p class="bubble" id="message" aria-live="polite">Hi Tapri Twelve! I’d like to place an order.</p>
+        <a class="btn btn-main" data-wa href="https://wa.me/919000000000?text=Hi%20Tapri%20Twelve%21%20I%E2%80%99d%20like%20to%20place%20an%20order."><svg aria-hidden="true"><use href="#wa"/></svg>Open WhatsApp</a>
+        <p class="small">Goes to +91 90000 00000</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="find" id="find-us">
+    <div class="wrap find-in">
+      <div>
+        <h2>Find us</h2>
+        <address class="plate"><div>
+          <span class="sign no">12</span><span class="sign road">100 Feet Road</span>
+          <span class="area">Indiranagar, Bengaluru 560038</span>
+        </div></address>
+      </div>
+      <div class="hours">
+        <h3>Open every day</h3>
+        <p class="sign">7am to 11pm</p>
+        <div class="cta"><a class="btn btn-main" href="https://www.google.com/maps/search/?api=1&amp;query=Tapri+Twelve+Caf%C3%A9%2C+12%2C+100+Feet+Road%2C+Indiranagar%2C+Bengaluru+560038">Get directions</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="sign">Tapri Twelve Café</p>
+    <p>12, 100 Feet Road, Indiranagar, Bengaluru 560038</p>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn" data-wa href="https://wa.me/919000000000?text=Hi%20Tapri%20Twelve%21%20I%E2%80%99d%20like%20to%20place%20an%20order."><svg aria-hidden="true"><use href="#wa"/></svg><span id="bar-label">Order on WhatsApp</span></a></div>
+</body>
+</html>
